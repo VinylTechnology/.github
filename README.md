@@ -1,2 +1,4 @@
 # .github
-This is a special repository. The contents of profile/README.md show up on the HollowTechnology profile.
+This repo shows up on the VinylTechnology Github Profile.
+
+Currently a work in progress.
